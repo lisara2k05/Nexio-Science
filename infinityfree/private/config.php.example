@@ -1,0 +1,7 @@
+<?php
+return [
+    'sheets_api_url' => 'https://script.google.com/macros/s/your-deployment-id/exec',
+    'sheets_api_secret' => 'replace-with-the-same-random-secret-set-in-Apps-Script',
+    'jwt_secret' => 'replace-with-a-different-random-secret-of-at-least-32-characters',
+    'allowed_origin' => 'https://YOUR-USERNAME.github.io',
+];
